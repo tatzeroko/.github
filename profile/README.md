@@ -1,35 +1,26 @@
 # Tatzeroko
 
-Tatzeroko is an open-source tooling project focused on developer productivity and language tooling.
+Open-source developer tools. Starting with Salesforce.
 
-The project currently explores language-aware tooling around Salesforce development, with an emphasis on clarity, correctness, and maintainability.
+Tatzeroko builds language intelligence and developer tooling with an emphasis on correctness, performance and developer experience.
 
-## 🔧 Current focus
+[Website](https://tatzeroko.dev) · [Documentation](https://tatzeroko.dev/docs/) · [Discussions](https://github.com/tatzeroko/tatzeroko/discussions)
 
-- Language tooling experiments
-- Editor integrations
-- Developer workflow automation
+## Language Tools
 
-## 📦 Main repository
+Tatzeroko Language Tools brings Salesforce language intelligence to VS Code.
 
-### **Tatzeroko Language Tools**
+- Typed Apex imports in Lightning web components.
+- Cross-language definitions and references.
+- Salesforce metadata intelligence.
+- Multi-project and package-aware navigation.
 
-https://github.com/tatzeroko/tatzeroko
+[Source code](https://github.com/tatzeroko/tatzeroko) · [Install for VS Code](https://marketplace.visualstudio.com/items?itemName=tatzeroko.tatzeroko-vscode) · [Getting started](https://tatzeroko.dev/docs/getting-started/)
 
-Contains the core language tooling currently under development.
+## Community
 
-## 🚧 Status
+Questions, feedback, ideas and contributions are welcome.
 
-Tatzeroko is in early development.
+Join the [discussions](https://github.com/tatzeroko/tatzeroko/discussions) or report reproducible problems through [GitHub Issues](https://github.com/tatzeroko/tatzeroko/issues).
 
-APIs, features, and structure may change as the project evolves.
-
-## 💬 Feedback
-
-Issues and discussions are welcome.
-
-If you’re interested in the project or have ideas to share, feel free to open an issue.
-
-## 📜 License
-
-Open source under the MIT license unless stated otherwise.
+Tatzeroko Language Tools is open source under the Apache-2.0 license.
