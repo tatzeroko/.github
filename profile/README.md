@@ -14,7 +14,7 @@ The project currently explores language-aware tooling around Salesforce developm
 
 ### **Tatzeroko Language Tools**
 
-https://github.com/tatzeroko/language-tools
+https://github.com/tatzeroko/tatzeroko
 
 Contains the core language tooling currently under development.
 
